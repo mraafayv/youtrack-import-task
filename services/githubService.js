@@ -11,10 +11,11 @@ async function fetchAllIssues(owner, repo) {
       owner,
       repo,
       headers: {
-        'X-GitHub-Api-Version': '2022-11-28'
-      }
+        "X-GitHub-Api-Version": "2022-11-28",
+      },
     });
-    console.log(res.data);
+    
+    return res.data;
   } catch (e) {
     console.error("Error: ", e.response.data);
   }
